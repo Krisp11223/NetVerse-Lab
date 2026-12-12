@@ -1,0 +1,6 @@
+{
+  "name": "NetVerse Lab",
+  "description": "Professional network engineering, topology simulation, GPON optical architecture, and interactive academy platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
